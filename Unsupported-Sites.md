@@ -1,9 +1,9 @@
 Currently not supported:
 
-Amateur.TV (They use Widevine now)  
-Cherry.tv (They switched to Agora)  
-ImLive (Too strict captcha protection for scraping)  
-LiveJasmin (No nudity in free streams)  
-ManyVids Live (They switched to Agora)  
+[Amateur.tv](https://www.amateur.tv/) (They use Widevine now)  
+[Cherry.tv](https://cherry.tv/) (They switched to Agora)  
+[ImLive](https://imlive.com/) (Too strict captcha protection for scraping)  
+[LiveJasmin](https://www.livejasmin.com/) (No nudity in free streams)  
+[ManyVids Live](https://www.manyvids.com/live) (They switched to Agora)  
 
-There are hundreds of clones of the sites above, you can read about them on [this site](https://adultwebcam.site/clone-sites-by-platform/).
+There are hundreds of clones of the sites above, you can read about them [here](https://adultwebcam.site/clone-sites-by-platform/).
