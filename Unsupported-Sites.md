@@ -1,6 +1,6 @@
 Currently not supported:
 
-<a href="https://www.amateur.tv/" target="_black">Amateur.tv</a>  
+<a href="https://www.amateur.tv/" target="_blank">Amateur.tv</a>  
 [Cherry.tv](https://cherry.tv/) (They switched to Agora)  
 [ImLive](https://imlive.com/) (Too strict captcha protection for scraping)  
 [LiveJasmin](https://www.livejasmin.com/) (No nudity in free streams)  
