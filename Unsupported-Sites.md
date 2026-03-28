@@ -1,6 +1,6 @@
 Currently not supported:
 
-[Amateur.tv](https://www.amateur.tv/) (They use Widevine now)
+[Amateur.tv](https://www.amateur.tv/) (They use Widevine now)  
 [Cherry.tv](https://cherry.tv/) (They switched to Agora)  
 [ImLive](https://imlive.com/) (Too strict captcha protection for scraping)  
 [LiveJasmin](https://www.livejasmin.com/) (No nudity in free streams)  
